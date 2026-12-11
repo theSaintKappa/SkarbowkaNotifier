@@ -1,6 +1,9 @@
 # SkarbowkaNotifier — run /skarbowka reload after changes
 config-version: 1
 
+# Global switch for all notifications (/skarbowka toggle)
+enabled: true
+
 # Who receives the notification
 notify-radius: 96
 require-notify-permission: true

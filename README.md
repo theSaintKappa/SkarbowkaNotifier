@@ -21,6 +21,7 @@ server. Edit `plugins/SkarbowkaNotifier/config.yml`, then run `/skarbowka reload
 | --- | --- | --- |
 | `/skarbowka reload` | `skarbowka.reload` (op) | Reload `config.yml` |
 | `/skarbowka test` | `skarbowka.test` (op) | Fire the jumpscare at your location, without waiting for a patrol |
+| `/skarbowka toggle` | `skarbowka.toggle` (op) | Enable or disable all notifications globally |
 | `/skarbowka version` | `skarbowka.use` (everyone) | Print the plugin version |
 
 `skarbowka.notify` defaults to true. Set it to false for a player to opt out of notifications.
@@ -48,6 +49,8 @@ disables particles. Every effect is toggleable in `config.yml`.
 `config.yml` is versioned with `config-version`. Unknown sound keys, particle keys, sound categories
 and out-of-range numbers fall back to defaults with a warning in the server log. Invalid MiniMessage
 markup falls back to plain text. Set `debug: true` to log detected patrols and player counts.
+`enabled` is the global switch, persisted by `/skarbowka toggle`; saving the config drops hand-written
+comments in that file.
 
 ## Development
 

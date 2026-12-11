@@ -47,6 +47,9 @@ final class AlertService {
     }
 
     private void alert(Location location, Settings settings) {
+        if (!settings.enabled) {
+            return;
+        }
         double radiusSquared = (double) settings.notifyRadius * settings.notifyRadius;
         Collection<Player> players = location.getNearbyPlayers(settings.notifyRadius,
                 player -> (!settings.requireNotifyPermission || player.hasPermission(NOTIFY_PERMISSION))

@@ -25,6 +25,7 @@ final class Settings {
     final int darknessSeconds;
     final int glowSeconds;
     final int particleCount;
+    final boolean enabled;
     final boolean requireNotifyPermission;
     final boolean elderGuardian;
     final boolean lightning;
@@ -58,6 +59,7 @@ final class Settings {
         this.darknessSeconds = number(config, logger, "darkness-seconds", 3, 0, 60);
         this.glowSeconds = number(config, logger, "glow-seconds", 120, 0, 3600);
         this.particleCount = number(config, logger, "particle-count", 30, 0, 500);
+        this.enabled = config.getBoolean("enabled", true);
         this.requireNotifyPermission = config.getBoolean("require-notify-permission", true);
         this.elderGuardian = config.getBoolean("elder-guardian", true);
         this.lightning = config.getBoolean("lightning", true);

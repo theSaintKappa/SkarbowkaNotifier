@@ -11,9 +11,9 @@ import org.bukkit.entity.Player;
 
 final class SkarbowkaCommand implements CommandExecutor, TabCompleter {
 
-    private static final List<String> SUBCOMMANDS = List.of("reload", "test", "version");
+    private static final List<String> SUBCOMMANDS = List.of("reload", "test", "toggle", "version");
     private static final String NO_PERMISSION = "You do not have permission to use this command.";
-    private static final String USAGE = "Usage: /skarbowka <reload|test|version>";
+    private static final String USAGE = "Usage: /skarbowka <reload|test|toggle|version>";
 
     private final SkarbowkaNotifier plugin;
 
@@ -48,6 +48,16 @@ final class SkarbowkaCommand implements CommandExecutor, TabCompleter {
                 plugin.alerts().test(player.getLocation());
                 sender.sendMessage(Component.text("Test jumpscare sent."));
             }
+            case "toggle" -> {
+                if (!sender.hasPermission("skarbowka.toggle")) {
+                    sender.sendMessage(Component.text(NO_PERMISSION));
+                    return true;
+                }
+                boolean enabled = plugin.toggle();
+                sender.sendMessage(Component.text(enabled
+                        ? "Notifications enabled for everyone."
+                        : "Notifications disabled for everyone."));
+            }
             case "version" -> sender.sendMessage(Component.text(
                     "SkarbowkaNotifier v" + plugin.getPluginMeta().getVersion() + " — patrols never sleep."));
             default -> sender.sendMessage(Component.text(USAGE));
@@ -66,6 +76,7 @@ final class SkarbowkaCommand implements CommandExecutor, TabCompleter {
                 .filter(subcommand -> switch (subcommand) {
                     case "reload" -> sender.hasPermission("skarbowka.reload");
                     case "test" -> sender.hasPermission("skarbowka.test");
+                    case "toggle" -> sender.hasPermission("skarbowka.toggle");
                     default -> true;
                 })
                 .toList();

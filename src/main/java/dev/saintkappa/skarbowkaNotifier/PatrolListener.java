@@ -18,7 +18,8 @@ final class PatrolListener implements Listener {
 
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
     void onCreatureSpawn(CreatureSpawnEvent event) {
-        if (event.getSpawnReason() != CreatureSpawnEvent.SpawnReason.PATROL
+        if (!plugin.settings().enabled
+                || event.getSpawnReason() != CreatureSpawnEvent.SpawnReason.PATROL
                 || !(event.getEntity() instanceof Raider raider)) {
             return;
         }

@@ -47,4 +47,12 @@ public final class SkarbowkaNotifier extends JavaPlugin {
         reloadConfig();
         this.settings = new Settings(getConfig(), getLogger());
     }
+
+    boolean toggle() {
+        boolean enabled = !settings.enabled;
+        getConfig().set("enabled", enabled);
+        saveConfig();
+        reload();
+        return enabled;
+    }
 }
