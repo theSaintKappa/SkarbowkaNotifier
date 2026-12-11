@@ -4,10 +4,19 @@ All notable changes to this project are documented here. Versions follow semanti
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-11
+
 ### Added
 
+- `/skarbowka toggle` with the `skarbowka.toggle` permission (op) to enable or disable all
+  notifications globally, persisted as `enabled` in `config.yml`.
 - GitHub Actions build on every push and pull request, with the shaded jar as a build artifact.
 - Tag-driven GitHub Releases that verify the tag matches `gradle.properties`.
+
+### Changed
+
+- Plugin name is `SkarbowkaNotifier`, so the data folder is `plugins/SkarbowkaNotifier/`.
+- Default chat message no longer mentions the captain.
 
 ## [1.0.0] - 2026-12-11
 

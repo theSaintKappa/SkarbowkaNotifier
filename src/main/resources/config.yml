@@ -16,7 +16,7 @@ suppress-radius: 64
 title: '<bold><gradient:#ff2020:#600000>SKARBÓWKA</gradient></bold>'
 subtitle: '<gray>Not them again...</gray>'
 actionbar: '<dark_red>⚠ SKARBÓWKA DETECTED ⚠</dark_red>'
-chat: '<dark_red>[Skarbówka]</dark_red> <gold>Patrol at </gold><yellow><underlined>{coords}</underlined></yellow><gold> — the captain is waiting.</gold>'
+chat: '<dark_red>[Skarbówka]</dark_red> <gold>Patrol at </gold><yellow><underlined>{coords}</underlined></yellow>'
 bossbar: '<bold><dark_red>SKARBÓWKA · {coords}</dark_red></bold>'
 bossbar-seconds: 10
 

@@ -80,7 +80,7 @@ final class Settings {
         this.subtitle = config.getString("subtitle", "<gray>Not them again...</gray>");
         this.actionbar = config.getString("actionbar", "<dark_red>⚠ SKARBÓWKA DETECTED ⚠</dark_red>");
         this.chat = config.getString("chat", "<dark_red>[Skarbówka]</dark_red> <gold>Patrol at </gold>"
-                + "<yellow><underlined>{coords}</underlined></yellow><gold> — the captain is waiting.</gold>");
+                + "<yellow><underlined>{coords}</underlined></yellow>");
         this.bossbar = config.getString("bossbar", "<bold><dark_red>SKARBÓWKA · {coords}</dark_red></bold>");
     }
 
