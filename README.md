@@ -13,7 +13,7 @@ Requires **Paper 26.3** and **Java 25**. Not Folia-compatible.
 ```
 
 Copy `build/libs/skarbowka-notifier-<version>-all.jar` into the server's `plugins/` folder and start the
-server. Edit `plugins/skarbowka-notifier/config.yml`, then run `/skarbowka reload`.
+server. Edit `plugins/SkarbowkaNotifier/config.yml`, then run `/skarbowka reload`.
 
 ## Commands
 

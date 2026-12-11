@@ -1,4 +1,4 @@
-name: skarbowka-notifier
+name: SkarbowkaNotifier
 version: '${version}'
 main: dev.saintkappa.skarbowkaNotifier.SkarbowkaNotifier
 api-version: '26.3'
