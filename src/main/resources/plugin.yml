@@ -1,0 +1,28 @@
+name: skarbowka-notifier
+version: '${version}'
+main: dev.saintkappa.skarbowkaNotifier.SkarbowkaNotifier
+api-version: '26.3'
+load: POSTWORLD
+author: saintkappa
+description: Detects pillager patrols and scares nearby players.
+
+commands:
+  skarbowka:
+    description: Skarbówka — reload the config, test the jumpscare or check the version
+    usage: /skarbowka <reload|test|version>
+    permission: skarbowka.use
+    permission-message: You do not have permission to use this command.
+
+permissions:
+  skarbowka.use:
+    description: Allows using /skarbowka
+    default: true
+  skarbowka.notify:
+    description: Receives patrol notifications. Set to false for a player to opt out.
+    default: true
+  skarbowka.reload:
+    description: Allows reloading config.yml
+    default: op
+  skarbowka.test:
+    description: Allows triggering a test jumpscare
+    default: op

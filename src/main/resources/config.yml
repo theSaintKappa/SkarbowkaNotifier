@@ -1,0 +1,38 @@
+# SkarbowkaNotifier — run /skarbowka reload after changes
+config-version: 1
+
+# Who receives the notification
+notify-radius: 96
+require-notify-permission: true
+
+# One patrol fires several spawn events. Collapse them into a single notification.
+suppress-seconds: 20
+suppress-radius: 64
+
+# Text: MiniMessage, placeholders {coords} {world} {distance} {count}
+title: '<bold><gradient:#ff2020:#600000>SKARBÓWKA</gradient></bold>'
+subtitle: '<gray>Not them again...</gray>'
+actionbar: '<dark_red>⚠ SKARBÓWKA DETECTED ⚠</dark_red>'
+chat: '<dark_red>[Skarbówka]</dark_red> <gold>Patrol at </gold><yellow><underlined>{coords}</underlined></yellow><gold> — the captain is waiting.</gold>'
+bossbar: '<bold><dark_red>SKARBÓWKA · {coords}</dark_red></bold>'
+bossbar-seconds: 10
+
+# Sounds: registry key (event.raid.horn or minecraft:event.raid.horn)
+sound: event.raid.horn
+sound-volume: 10.0
+sound-pitch: 0.6
+sound-category: HOSTILE
+stinger-sound: block.sculk_shrieker.shriek
+stinger-volume: 8.0
+stinger-pitch: 0.8
+
+# Jumpscare and effects
+elder-guardian: true
+stinger-delay-ticks: 10
+darkness-seconds: 3
+glow-seconds: 120
+lightning: true
+particle: ominous_spawning
+particle-count: 30
+
+debug: false
